@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaaS admin console, a case study — Ahmed Badr Mostafa</title>
+<meta name="description" content="Front-end work on a SaaS admin console in Angular 21: subscription plans you can copy, feature flags that warn you, and invitation links checked before the form opens.">
+<meta name="theme-color" content="#3B2BFF">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SaaS admin console, a case study">
+<meta property="og:description" content="Front-end work on a SaaS admin console in Angular 21: subscription plans you can copy, feature flags that warn you, and invitation links checked before the form opens.">
+<meta property="og:image" content="https://protofilo-updated.vercel.app/assets/img/shot-console.webp">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/IBMPlexSansArabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* Before first paint: restore the saved language. */
+(function(r){
+  try{if(localStorage.getItem('ab-lang')==='ar'){r.lang='ar';r.dir='rtl';r.setAttribute('data-lang','ar')}}catch(e){}
+})(document.documentElement);
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/case.css">
+</head>
+<body>
+<a class="skip" href="#top"><span class="en">Skip to content</span><span class="ar">تخطَّ إلى المحتوى</span></a>
+
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="brand" href="index.html#top"><span class="en">Ahmed Badr Mostafa<sup>®</sup></span><span class="ar">أحمد بدر مصطفى<sup>®</sup></span></a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="index.html#about"><span class="en">About</span><span class="ar">نبذة</span></a>
+      <a href="index.html#work"><span class="en">Work</span><span class="ar">المشاريع</span></a>
+      <a href="index.html#index"><span class="en">More work</span><span class="ar">مشاريع أخرى</span></a>
+      <a href="index.html#stack"><span class="en">Stack</span><span class="ar">المهارات</span></a>
+      <a href="index.html#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a>
+    </nav>
+    <div class="head-tools">
+      <button class="pill menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="en">Menu</span><span class="ar">القائمة</span>
+      </button>
+      <button class="pill" id="lang" type="button" aria-label="Switch language">
+        <span class="en">العربية</span><span class="ar">English</span>
+      </button>
+      <a class="pill pill--solid" href="mailto:ahmed.badr.mostafaa@gmail.com?subject=Front-end%20role">
+        <span class="en">Say hello</span><span class="ar">كلّمني</span>
+        <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H4M10 2v6" stroke="currentColor" stroke-width="1.4"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top" class="case">
+
+  <section class="case-hero">
+    <div class="wrap">
+      <a class="case-back" href="index.html#work"><span class="en">All projects</span><span class="ar">كل المشاريع</span></a>
+      <h1 class="case-title"><span class="en">SaaS admin console</span><span class="ar">لوحة إدارة SaaS</span></h1>
+      <div class="case-hero__in">
+        <div>
+          <p class="case-lede"><span class="en">The internal tool behind a learning product: clients, plans, feature flags, revenue, tickets and who may touch what.</span><span class="ar">الأداة الداخلية وراء منتج تعليمي: العملاء والباقات وتفعيل المزايا والإيرادات والتذاكر، ومن يحق له تغيير ماذا.</span></p>
+        </div>
+        <dl class="case-facts">
+          <div><dt><span class="en">Role</span><span class="ar">الدور</span></dt><dd><span class="en">Front end, in a team</span><span class="ar">الواجهة، ضمن فريق</span></dd></div>
+          <div><dt><span class="en">My work</span><span class="ar">فترة عملي</span></dt><dd><span class="en">Feb to March 2026</span><span class="ar">فبراير إلى مارس ٢٠٢٦</span></dd></div>
+          <div><dt><span class="en">With</span><span class="ar">الأدوات</span></dt><dd>Angular 21, SSR, Signals, Vitest</dd></div>
+          <div><dt><span class="en">Status</span><span class="ar">الحالة</span></dt><dd><span class="en">In production, behind a login</span><span class="ar">في الإنتاج، خلف تسجيل دخول</span></dd></div>
+        </dl>
+      </div>
+      <figure class="case-shot">
+        <img src="assets/img/shot-console.webp" width="1600" height="1000" alt="Console overview with tenants, revenue and plan charts.">
+        <figcaption><span class="en">Company names and logos are replaced, and the data is made up.</span><span class="ar">أسماء الشركة وشعاراتها مستبدلة، والبيانات تجريبية.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="case-sec">
+    <div class="wrap case-two">
+      <h2 class="case-h"><span class="en">A wrong switch here reaches every client</span><span class="ar">مفتاح خاطئ هنا يصل إلى كل العملاء</span></h2>
+      <div class="case-text">
+        <p><span class="en">One plan can serve dozens of organisations, so the screens have to make a mistake hard to make.</span><span class="ar">قد تخدم الباقة الواحدة عشرات الجهات، لذلك يجب أن تجعل الشاشات الخطأ صعباً.</span></p>
+        <p><span class="en">I laid out the first version of the shell and its pages, then built the plan forms, the feature flag form, user editing, contacts and password setup.</span><span class="ar">وضعت النسخة الأولى من الهيكل وصفحاته، ثم بنيت نماذج الباقات ونموذج تفعيل المزايا وتعديل المستخدمين وجهات الاتصال وإعداد كلمة المرور.</span></p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="case-demo sheet" id="try">
+    <div class="wrap">
+      <div class="case-two">
+        <h2 class="case-h"><span class="en">A new plan starts from an old one</span><span class="ar">باقة جديدة تبدأ من باقة قائمة</span></h2>
+        <div class="case-text"><p><span class="en">Most new plans are an old one with two changes. Copy fills the form, renames it and clears the default flag, so a copy can never quietly become the plan every new client gets.</span><span class="ar">معظم الباقات الجديدة باقة قديمة بتغييرين. النسخ يملأ النموذج ويغيّر الاسم ويلغي خيار الافتراضية، فلا تصبح النسخة دون قصد باقة كل عميل جديد.</span></p></div>
+      </div>
+      <form class="demo" id="demo" data-demo="plans" autocomplete="off">
+        <fieldset class="demo__pick"><legend><span class="en">Copy a plan</span><span class="ar">انسخ باقة</span></legend>
+          <label><input type="radio" name="plan" value="starter"><span>Starter</span></label>
+          <label><input type="radio" name="plan" value="professional" checked><span>Professional</span></label>
+          <label><input type="radio" name="plan" value="professional-copy"><span>Professional (Copy)</span></label>
+        </fieldset>
+        <div class="demo__form">
+          <div class="demo__grid">
+            <label class="demo__field"><span><span class="en">Name</span><span class="ar">الاسم</span></span><input type="text" name="planname" dir="ltr"></label>
+            <label class="demo__field"><span><span class="en">Display name</span><span class="ar">الاسم الظاهر</span></span><input type="text" name="display" dir="ltr"></label>
+          </div>
+          <div class="switches" id="features"></div>
+          <p class="demo__rule" dir="ltr"><code id="rule"></code></p>
+        </div>
+      </form>
+      <p class="demo__note"><span class="en">The server sends one row for every plan and feature, so each feature arrives several times. The form keeps one switch for each. Copying a copy never names it copy-copy.</span><span class="ar">يرسل الخادم صفاً لكل باقة مع كل ميزة، فتصل الميزة نفسها أكثر من مرة، ويُبقي النموذج مفتاحاً واحداً لكل منها. ونسخ النسخة لا يسمّيها copy-copy أبداً.</span></p>
+    </div>
+  </section>
+
+
+  <section class="case-sec sheet">
+    <div class="wrap">
+      <div class="case-pair case-pair--top">
+        <div class="case-text">
+          <h2 class="case-h case-h--s"><span class="en">A flag that warns you</span><span class="ar">مفتاح ينبّهك</span></h2>
+          <p><span class="en">Turn a feature on for everyone while no plan includes it, and the form says so before you save. A feature key is locked once it exists, because code depends on it.</span><span class="ar">إذا فعّلت ميزة للجميع ولا توجد باقة تشملها، نبّهك النموذج قبل الحفظ. ومعرّف الميزة يُقفل بعد إنشائها لأن الكود يعتمد عليه.</span></p>
+        </div>
+        <div class="case-text">
+          <h2 class="case-h case-h--s"><span class="en">The link is checked first</span><span class="ar">الرابط يُفحص أولاً</span></h2>
+          <p><span class="en">A set-password link is tested before the form opens. If it has expired, you get a way to ask for a new one, not a form that fails at the end.</span><span class="ar">يُفحص رابط إعداد كلمة المرور قبل فتح النموذج. فإن انتهت صلاحيته ظهرت لك طريقة لطلب رابط جديد، لا نموذج يفشل في آخر خطوة.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-next sheet">
+    <div class="wrap">
+      <div class="case-two">
+        <h2 class="case-h"><span class="en">What I would change now</span><span class="ar">ما كنت سأغيّره الآن</span></h2>
+        <div class="case-text">
+          <p><span class="en">Copying the same plan twice suggests the same name twice, and the display name of a copied copy says (Copy) two times. I would clean both and number them.</span><span class="ar">نسخ الباقة نفسها مرتين يقترح الاسم نفسه مرتين، والاسم الظاهر لنسخة النسخة تتكرر فيه كلمة (Copy). كنت سأنظّف الاسمين وأرقّم النسخ.</span></p>
+          <p><span class="en">The form asks for up to 500 rows to build a short list of features. The server should send that list ready.</span><span class="ar">يطلب النموذج حتى ٥٠٠ صف ليبني قائمة مزايا قصيرة. الأفضل أن يرسلها الخادم جاهزة.</span></p>
+        </div>
+      </div>
+      <p class="case-go"><a href="school-system.html"><span><span class="en">Next project</span><span class="ar">المشروع التالي</span></span><b><span class="en">School management system</span><span class="ar">نظام إدارة المدارس</span></b></a></p>
+    </div>
+  </section>
+
+  <section class="contact sheet" id="contact">
+    <div class="wrap">
+      <div class="contact__eyebrow mono"><span class="en">Contact</span><span class="ar">تواصل</span></div>
+      <h2 class="contact__big"><span class="en">Let's talk</span><span class="ar">خلّينا نتكلم</span></h2>
+      <p class="contact__v" style="max-width:52ch;margin-block-start:18px;color:rgba(255,255,255,.88)">
+        <span class="en">I'm looking for a front-end role, remote or Giza-based, in Angular or React. Email is the fastest way to reach me.</span>
+        <span class="ar">أبحث عن فرصة في تطوير الواجهات، عن بُعد أو من الجيزة، بـ Angular أو React. أسرع طريقة للوصول إليّ هي البريد.</span>
+      </p>
+      <a class="contact__mail" href="mailto:ahmed.badr.mostafaa@gmail.com">ahmed.badr.mostafaa@gmail.com</a>
+      <div class="contact__actions">
+        <a class="pill pill--solid" href="mailto:ahmed.badr.mostafaa@gmail.com?subject=Front-end%20role">
+          <span class="en">Email me</span><span class="ar">راسلني بالبريد</span>
+        </a>
+        <a class="pill" href="Ahmed-Badr-CV.pdf" download>
+          <span class="en">Download CV (PDF)</span><span class="ar">تحميل السيرة الذاتية (PDF)</span>
+        </a>
+      </div>
+
+      <div class="contact__grid">
+        <div>
+          <div class="contact__k"><span class="en">Phone</span><span class="ar">الهاتف</span></div>
+          <div class="contact__v"><a href="tel:+201554357738" dir="ltr">+20 155 435 7738</a></div>
+        </div>
+        <div>
+          <div class="contact__k">LinkedIn</div>
+          <div class="contact__v"><a href="https://www.linkedin.com/in/ahmed-badr-8389142b3/" target="_blank" rel="noopener">ahmed-badr-8389142b3</a></div>
+        </div>
+        <div>
+          <div class="contact__k">GitHub</div>
+          <div class="contact__v"><a href="https://github.com/Ahmedbadara12" target="_blank" rel="noopener">Ahmedbadara12</a></div>
+        </div>
+        <div>
+          <div class="contact__k"><span class="en">Based in</span><span class="ar">المقر</span></div>
+          <div class="contact__v"><span class="en">6th of October, Giza · GMT+2 · open to remote</span><span class="ar">٦ أكتوبر، الجيزة · GMT+2 · متاح عن بُعد</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in mono">
+    <span><span class="en">Designed and built by Ahmed Badr Mostafa, 2026.</span><span class="ar">تصميم وتطوير أحمد بدر مصطفى، ٢٠٢٦.</span></span>
+    <span style="display:flex;gap:18px">
+      <a href="#top"><span class="en">Back to top ↑</span><span class="ar">إلى الأعلى ↑</span></a>
+    </span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/case.js" defer></script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

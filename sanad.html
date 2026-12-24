@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanad, a case study — Ahmed Badr Mostafa</title>
+<meta name="description" content="How I built Sanad, an Arabic-first requests and approvals portal in Angular 22 with an ASP.NET Core API. Try the claim that has to match its lines.">
+<meta name="theme-color" content="#3B2BFF">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Sanad, a case study">
+<meta property="og:description" content="How I built Sanad, an Arabic-first requests and approvals portal in Angular 22 with an ASP.NET Core API. Try the claim that has to match its lines.">
+<meta property="og:image" content="https://protofilo-updated.vercel.app/assets/img/case-sanad-en.webp">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/IBMPlexSansArabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* Before first paint: restore the saved language. */
+(function(r){
+  try{if(localStorage.getItem('ab-lang')==='ar'){r.lang='ar';r.dir='rtl';r.setAttribute('data-lang','ar')}}catch(e){}
+})(document.documentElement);
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/case.css">
+</head>
+<body>
+<a class="skip" href="#top"><span class="en">Skip to content</span><span class="ar">تخطَّ إلى المحتوى</span></a>
+
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="brand" href="index.html#top"><span class="en">Ahmed Badr Mostafa<sup>®</sup></span><span class="ar">أحمد بدر مصطفى<sup>®</sup></span></a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="index.html#about"><span class="en">About</span><span class="ar">نبذة</span></a>
+      <a href="index.html#work"><span class="en">Work</span><span class="ar">المشاريع</span></a>
+      <a href="index.html#index"><span class="en">More work</span><span class="ar">مشاريع أخرى</span></a>
+      <a href="index.html#stack"><span class="en">Stack</span><span class="ar">المهارات</span></a>
+      <a href="index.html#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a>
+    </nav>
+    <div class="head-tools">
+      <button class="pill menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="en">Menu</span><span class="ar">القائمة</span>
+      </button>
+      <button class="pill" id="lang" type="button" aria-label="Switch language">
+        <span class="en">العربية</span><span class="ar">English</span>
+      </button>
+      <a class="pill pill--solid" href="mailto:ahmed.badr.mostafaa@gmail.com?subject=Front-end%20role">
+        <span class="en">Say hello</span><span class="ar">كلّمني</span>
+        <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H4M10 2v6" stroke="currentColor" stroke-width="1.4"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top" class="case">
+
+  <section class="case-hero">
+    <div class="wrap">
+      <a class="case-back" href="index.html#work"><span class="en">All projects</span><span class="ar">كل المشاريع</span></a>
+      <h1 class="case-title"><span class="en">Sanad</span><span class="ar">سند</span></h1>
+      <div class="case-hero__in">
+        <div>
+          <p class="case-lede"><span class="en">People send claims, permits and purchases, officers decide, and every step is recorded. Designed in Arabic first, then in English.</span><span class="ar">يرسل الناس المطالبات والتصاريح والمشتريات، ويبتّ فيها الموظفون، وكل خطوة مسجّلة. صُمم بالعربية أولاً ثم بالإنجليزية.</span></p>
+          <p class="case-links"><a href="https://sanad-portal-phi.vercel.app" target="_blank" rel="noopener"><span class="en">Open the live demo</span><span class="ar">افتح النسخة الحية</span></a><a href="https://github.com/Ahmedbadara12/sanad-portal" target="_blank" rel="noopener"><span class="en">Read the code</span><span class="ar">اقرأ الكود</span></a></p>
+        </div>
+        <dl class="case-facts">
+          <div><dt><span class="en">Role</span><span class="ar">الدور</span></dt><dd><span class="en">Everything, solo</span><span class="ar">المشروع كاملاً، وحدي</span></dd></div>
+          <div><dt><span class="en">Built</span><span class="ar">البناء</span></dt><dd><span class="en">December 2026</span><span class="ar">ديسمبر ٢٠٢٦</span></dd></div>
+          <div><dt><span class="en">With</span><span class="ar">الأدوات</span></dt><dd>Angular 22, NgRx, ASP.NET Core 8</dd></div>
+        </dl>
+      </div>
+      <figure class="case-shot">
+        <img class="en" src="assets/img/case-sanad-en.webp" width="1600" height="1000" alt="Requests list in English with filters, status and value.">
+        <img class="ar" src="assets/img/case-sanad-ar.webp" width="1600" height="1000" alt="قائمة الطلبات بالعربية مع التصفية والحالة والقيمة.">
+        <figcaption><span class="en">From the live demo. The data is made up.</span><span class="ar">من النسخة التجريبية الحية، والبيانات تجريبية.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="case-sec">
+    <div class="wrap case-two">
+      <h2 class="case-h"><span class="en">Paperwork that can be trusted</span><span class="ar">معاملات يمكن الوثوق بها</span></h2>
+      <div class="case-text">
+        <p><span class="en">An approval system is only useful if the numbers add up, two people cannot decide the same request, and anyone can later see who did what.</span><span class="ar">نظام الاعتماد لا يفيد إلا إذا كانت الأرقام صحيحة، ولا يبتّ شخصان في الطلب نفسه، ويمكن لاحقاً معرفة من فعل ماذا.</span></p>
+        <p><span class="en">I built both sides: the Angular client and the API that enforces the rules.</span><span class="ar">بنيت الطرفين: واجهة Angular والـ API الذي يفرض القواعد.</span></p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="case-demo sheet" id="try">
+    <div class="wrap">
+      <div class="case-two">
+        <h2 class="case-h"><span class="en">The total has to match the lines</span><span class="ar">المبلغ يجب أن يطابق البنود</span></h2>
+        <div class="case-text"><p><span class="en">A claim has a total and a list of what was bought. The form checks one against the other while you type, and will not send a claim that disagrees with itself.</span><span class="ar">في المطالبة مبلغ إجمالي وقائمة بما اشتُري. يقارن النموذج بينهما أثناء الكتابة، ولا يرسل مطالبة تناقض نفسها.</span></p></div>
+      </div>
+      <form class="demo" id="demo" data-demo="claim" autocomplete="off">
+        <div class="claim__sum">
+          <span><span class="en">Lines add up to</span><span class="ar">مجموع البنود</span></span>
+          <b id="total" dir="ltr"></b>
+          <p class="demo__verdict" id="verdict" role="status"></p>
+          <button class="demo__btn" type="button" id="send"><span class="en">Submit claim</span><span class="ar">أرسل المطالبة</span></button>
+          <p id="sent" role="status" hidden><span class="en">It would be sent now. This is only a demo.</span><span class="ar">كانت ستُرسل الآن. هذه مجرد تجربة.</span></p>
+        </div>
+        <div class="demo__form">
+          <label class="demo__field"><span><span class="en">Claimed amount</span><span class="ar">المبلغ المطلوب</span></span><input type="number" name="amount" min="0" step="any" inputmode="decimal" value="1300"></label>
+          <div class="claim">
+            <fieldset class="claim__line"><legend><span class="en">Meeting room</span><span class="ar">قاعة الاجتماع</span></legend><label><span><span class="en">Quantity</span><span class="ar">الكمية</span></span><input type="number" min="0" step="any" inputmode="decimal" value="1"></label><label><span><span class="en">Unit price</span><span class="ar">سعر الوحدة</span></span><input type="number" min="0" step="any" inputmode="decimal" value="900"></label><output dir="ltr"></output></fieldset>
+            <fieldset class="claim__line"><legend><span class="en">Lunch</span><span class="ar">الغداء</span></legend><label><span><span class="en">Quantity</span><span class="ar">الكمية</span></span><input type="number" min="0" step="any" inputmode="decimal" value="12"></label><label><span><span class="en">Unit price</span><span class="ar">سعر الوحدة</span></span><input type="number" min="0" step="any" inputmode="decimal" value="45"></label><output dir="ltr"></output></fieldset>
+            <fieldset class="claim__line"><legend><span class="en">Printing</span><span class="ar">الطباعة</span></legend><label><span><span class="en">Quantity</span><span class="ar">الكمية</span></span><input type="number" min="0" step="any" inputmode="decimal" value="20"></label><label><span><span class="en">Unit price</span><span class="ar">سعر الوحدة</span></span><input type="number" min="0" step="any" inputmode="decimal" value="3"></label><output dir="ltr"></output></fieldset>
+          </div>
+        </div>
+      </form>
+      <p class="demo__note"><span class="en">The claim starts 200 short, so it cannot be sent. Fix the amount or a line. A difference of up to half a pound is allowed for rounding.</span><span class="ar">تبدأ المطالبة بنقص 200 فلا يمكن إرسالها. صحّح المبلغ أو أحد البنود. يُسمح بفرق حتى نصف جنيه للتقريب.</span></p>
+    </div>
+  </section>
+
+
+  <section class="case-sec sheet">
+    <div class="wrap">
+      <div class="case-pair case-pair--top">
+        <div class="case-text">
+          <h2 class="case-h case-h--s"><span class="en">Two officers, one decision</span><span class="ar">موظفان وقرار واحد</span></h2>
+          <p><span class="en">If two officers decide the same request, the second is told it is already decided. The first decision is never replaced.</span><span class="ar">إذا بتّ موظفان في الطلب نفسه، يُخبَر الثاني بأن القرار اتُّخذ، ولا يُستبدل القرار الأول أبداً.</span></p>
+        </div>
+        <div class="case-text">
+          <h2 class="case-h case-h--s"><span class="en">A letter anyone can check</span><span class="ar">خطاب يمكن لأي شخص التحقق منه</span></h2>
+          <p><span class="en">A decided request has an official Arabic PDF with a QR code. The public check page shows the reference, the decision and the date, and nothing else.</span><span class="ar">للطلب المبتوت فيه خطاب PDF رسمي بالعربية مع رمز QR. وصفحة التحقق العامة تعرض الرقم المرجعي والقرار والتاريخ فقط.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-next sheet">
+    <div class="wrap">
+      <div class="case-two">
+        <h2 class="case-h"><span class="en">What I would change now</span><span class="ar">ما كنت سأغيّره الآن</span></h2>
+        <div class="case-text">
+          <p><span class="en">The demo server sleeps when idle, so the first visit can wait up to a minute. A real product would need a server that stays awake.</span><span class="ar">خادم النسخة التجريبية ينام عند الخمول، فقد تنتظر الزيارة الأولى حتى دقيقة. المنتج الحقيقي يحتاج خادماً يعمل دائماً.</span></p>
+          <p><span class="en">The demo data is rebuilt whenever that server restarts. I would move it to a lasting database first.</span><span class="ar">تُبنى البيانات التجريبية من جديد كلما أُعيد تشغيل الخادم. أول ما كنت سأفعله هو نقلها إلى قاعدة بيانات دائمة.</span></p>
+        </div>
+      </div>
+      <p class="case-go"><a href="fx-lens.html"><span><span class="en">Next project</span><span class="ar">المشروع التالي</span></span><b>FX Lens</b></a></p>
+    </div>
+  </section>
+
+  <section class="contact sheet" id="contact">
+    <div class="wrap">
+      <div class="contact__eyebrow mono"><span class="en">Contact</span><span class="ar">تواصل</span></div>
+      <h2 class="contact__big"><span class="en">Let's talk</span><span class="ar">خلّينا نتكلم</span></h2>
+      <p class="contact__v" style="max-width:52ch;margin-block-start:18px;color:rgba(255,255,255,.88)">
+        <span class="en">I'm looking for a front-end role, remote or Giza-based, in Angular or React. Email is the fastest way to reach me.</span>
+        <span class="ar">أبحث عن فرصة في تطوير الواجهات، عن بُعد أو من الجيزة، بـ Angular أو React. أسرع طريقة للوصول إليّ هي البريد.</span>
+      </p>
+      <a class="contact__mail" href="mailto:ahmed.badr.mostafaa@gmail.com">ahmed.badr.mostafaa@gmail.com</a>
+      <div class="contact__actions">
+        <a class="pill pill--solid" href="mailto:ahmed.badr.mostafaa@gmail.com?subject=Front-end%20role">
+          <span class="en">Email me</span><span class="ar">راسلني بالبريد</span>
+        </a>
+        <a class="pill" href="Ahmed-Badr-CV.pdf" download>
+          <span class="en">Download CV (PDF)</span><span class="ar">تحميل السيرة الذاتية (PDF)</span>
+        </a>
+      </div>
+
+      <div class="contact__grid">
+        <div>
+          <div class="contact__k"><span class="en">Phone</span><span class="ar">الهاتف</span></div>
+          <div class="contact__v"><a href="tel:+201554357738" dir="ltr">+20 155 435 7738</a></div>
+        </div>
+        <div>
+          <div class="contact__k">LinkedIn</div>
+          <div class="contact__v"><a href="https://www.linkedin.com/in/ahmed-badr-8389142b3/" target="_blank" rel="noopener">ahmed-badr-8389142b3</a></div>
+        </div>
+        <div>
+          <div class="contact__k">GitHub</div>
+          <div class="contact__v"><a href="https://github.com/Ahmedbadara12" target="_blank" rel="noopener">Ahmedbadara12</a></div>
+        </div>
+        <div>
+          <div class="contact__k"><span class="en">Based in</span><span class="ar">المقر</span></div>
+          <div class="contact__v"><span class="en">6th of October, Giza · GMT+2 · open to remote</span><span class="ar">٦ أكتوبر، الجيزة · GMT+2 · متاح عن بُعد</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in mono">
+    <span><span class="en">Designed and built by Ahmed Badr Mostafa, 2026.</span><span class="ar">تصميم وتطوير أحمد بدر مصطفى، ٢٠٢٦.</span></span>
+    <span style="display:flex;gap:18px">
+      <a href="#top"><span class="en">Back to top ↑</span><span class="ar">إلى الأعلى ↑</span></a>
+    </span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/case.js" defer></script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

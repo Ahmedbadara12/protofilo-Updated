@@ -620,3 +620,4 @@ html.motion[data-lang="ar"] .flip__obj{--ry:180deg}
 ::view-transition-new(line-3){animation-delay:.52s}
 @keyframes roll-out{to{transform:translateY(-115%)}}
 @keyframes roll-in{from{transform:translateY(115%)}}
+.card__links{display:flex;flex-wrap:wrap;gap:4px 22px}

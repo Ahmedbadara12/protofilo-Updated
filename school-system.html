@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>School management system, a case study — Ahmed Badr Mostafa</title>
+<meta name="description" content="Front-end work on a school management system in Angular 21: an application form where a specialisation can be chosen only once, interview scoring and a shared table.">
+<meta name="theme-color" content="#3B2BFF">
+<meta property="og:type" content="article">
+<meta property="og:title" content="School management system, a case study">
+<meta property="og:description" content="Front-end work on a school management system in Angular 21: an application form where a specialisation can be chosen only once, interview scoring and a shared table.">
+<meta property="og:image" content="https://protofilo-updated.vercel.app/assets/img/case-school-en.webp">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/IBMPlexSansArabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* Before first paint: restore the saved language. */
+(function(r){
+  try{if(localStorage.getItem('ab-lang')==='ar'){r.lang='ar';r.dir='rtl';r.setAttribute('data-lang','ar')}}catch(e){}
+})(document.documentElement);
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/case.css">
+</head>
+<body>
+<a class="skip" href="#top"><span class="en">Skip to content</span><span class="ar">تخطَّ إلى المحتوى</span></a>
+
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="brand" href="index.html#top"><span class="en">Ahmed Badr Mostafa<sup>®</sup></span><span class="ar">أحمد بدر مصطفى<sup>®</sup></span></a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="index.html#about"><span class="en">About</span><span class="ar">نبذة</span></a>
+      <a href="index.html#work"><span class="en">Work</span><span class="ar">المشاريع</span></a>
+      <a href="index.html#index"><span class="en">More work</span><span class="ar">مشاريع أخرى</span></a>
+      <a href="index.html#stack"><span class="en">Stack</span><span class="ar">المهارات</span></a>
+      <a href="index.html#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a>
+    </nav>
+    <div class="head-tools">
+      <button class="pill menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="en">Menu</span><span class="ar">القائمة</span>
+      </button>
+      <button class="pill" id="lang" type="button" aria-label="Switch language">
+        <span class="en">العربية</span><span class="ar">English</span>
+      </button>
+      <a class="pill pill--solid" href="mailto:ahmed.badr.mostafaa@gmail.com?subject=Front-end%20role">
+        <span class="en">Say hello</span><span class="ar">كلّمني</span>
+        <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H4M10 2v6" stroke="currentColor" stroke-width="1.4"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top" class="case">
+
+  <section class="case-hero">
+    <div class="wrap">
+      <a class="case-back" href="index.html#work"><span class="en">All projects</span><span class="ar">كل المشاريع</span></a>
+      <h1 class="case-title"><span class="en">School management system</span><span class="ar">نظام إدارة المدارس</span></h1>
+      <div class="case-hero__in">
+        <div>
+          <p class="case-lede"><span class="en">Admissions, subjects, attendance, staff and interviews for a group of technical schools, used by students, teachers and administrators.</span><span class="ar">القبول والمواد والحضور والموظفون والمقابلات لمجموعة مدارس فنية، يستخدمه الطلاب والمعلمون والإدارة.</span></p>
+        </div>
+        <dl class="case-facts">
+          <div><dt><span class="en">Role</span><span class="ar">الدور</span></dt><dd><span class="en">Front end, in a team</span><span class="ar">الواجهة، ضمن فريق</span></dd></div>
+          <div><dt><span class="en">My work</span><span class="ar">فترة عملي</span></dt><dd><span class="en">April to June 2026</span><span class="ar">أبريل إلى يونيو ٢٠٢٦</span></dd></div>
+          <div><dt><span class="en">With</span><span class="ar">الأدوات</span></dt><dd>Angular 21, RxJS, PrimeNG, Tailwind</dd></div>
+          <div><dt><span class="en">Status</span><span class="ar">الحالة</span></dt><dd><span class="en">In production, behind a login</span><span class="ar">في الإنتاج، خلف تسجيل دخول</span></dd></div>
+        </dl>
+      </div>
+      <figure class="case-shot">
+        <img class="en" src="assets/img/case-school-en.webp" width="1600" height="1000" alt="Teachers list in English with search, filters and status.">
+        <img class="ar" src="assets/img/shot-school-ar.webp" width="1600" height="1000" alt="قائمة المعلمين بالعربية مع البحث والتصفية والحالة.">
+        <figcaption><span class="en">The school's name and logo are replaced, and the data is made up.</span><span class="ar">اسم المدرسة وشعارها مستبدلان، والبيانات تجريبية.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="case-sec">
+    <div class="wrap case-two">
+      <h2 class="case-h"><span class="en">The first screen a family sees</span><span class="ar">أول شاشة تراها الأسرة</span></h2>
+      <div class="case-text">
+        <p><span class="en">Before a student has an account, they fill in one public form: their details, a school, and five specialisations in order of preference. Many do it once, from a phone.</span><span class="ar">قبل أن يملك الطالب حساباً يملأ نموذجاً عاماً واحداً: بياناته والمدرسة وخمسة تخصصات بترتيب الرغبة. وكثيرون يملؤونه مرة واحدة ومن الهاتف.</span></p>
+        <p><span class="en">I built that form, the interview scoring screens, and parts of the student and admin portals.</span><span class="ar">بنيت هذا النموذج وشاشات تقييم المقابلات، وأجزاء من بوابتي الطالب والإدارة.</span></p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="case-demo sheet" id="try">
+    <div class="wrap">
+      <div class="case-two">
+        <h2 class="case-h"><span class="en">Five choices, never the same one twice</span><span class="ar">خمس رغبات بلا تكرار</span></h2>
+        <div class="case-text"><p><span class="en">Instead of an error after sending, a specialisation you have picked leaves the other lists. Each list still shows its own choice. Change the school and the choices clear, because the next school may not teach them.</span><span class="ar">بدلاً من رسالة خطأ بعد الإرسال، يختفي التخصص الذي اخترته من القوائم الأخرى، ويبقى في قائمته. وإذا غيّرت المدرسة أُفرغت الرغبات، فقد لا تدرّسها المدرسة الأخرى.</span></p></div>
+      </div>
+      <form class="demo" id="demo" data-demo="choices" autocomplete="off">
+        <fieldset class="demo__pick"><legend><span class="en">School</span><span class="ar">المدرسة</span></legend>
+          <label><input type="radio" name="school" value="north" checked><span><span class="en">North technical school</span><span class="ar">المدرسة الفنية الشمالية</span></span></label>
+          <label><input type="radio" name="school" value="south"><span><span class="en">South technical school</span><span class="ar">المدرسة الفنية الجنوبية</span></span></label>
+        </fieldset>
+        <div class="demo__form">
+          <div class="demo__grid">
+            <label class="demo__field"><span><span class="en">First choice</span><span class="ar">الرغبة الأولى</span></span><select name="p0"></select></label>
+            <label class="demo__field"><span><span class="en">Second choice</span><span class="ar">الرغبة الثانية</span></span><select name="p1"></select></label>
+            <label class="demo__field"><span><span class="en">Third choice</span><span class="ar">الرغبة الثالثة</span></span><select name="p2"></select></label>
+            <label class="demo__field"><span><span class="en">Fourth choice</span><span class="ar">الرغبة الرابعة</span></span><select name="p3"></select></label>
+            <label class="demo__field demo__field--wide"><span><span class="en">Fifth choice</span><span class="ar">الرغبة الخامسة</span></span><select name="p4"></select></label>
+          </div>
+          <p class="demo__verdict" id="verdict" role="status"></p>
+        </div>
+      </form>
+      <p class="demo__note"><span class="en">A working copy of the rule, with made-up schools. Open two lists and look for what is missing.</span><span class="ar">نسخة تعمل بالقاعدة نفسها، بمدارس غير حقيقية. افتح قائمتين ولاحظ ما ينقص.</span></p>
+    </div>
+  </section>
+
+
+  <section class="case-sec sheet">
+    <div class="wrap">
+      <div class="case-pair case-pair--top">
+        <div class="case-text">
+          <h2 class="case-h case-h--s"><span class="en">It knows when it is closed</span><span class="ar">يعرف متى يكون مغلقاً</span></h2>
+          <p><span class="en">The form asks the server whether applications are open before it shows anything to fill in. Nobody types a page of details to be told the period has ended.</span><span class="ar">يسأل النموذج الخادم هل باب التقديم مفتوح قبل أن يعرض أي حقل. فلا يكتب أحد صفحة كاملة ثم يُقال له إن الفترة انتهت.</span></p>
+        </div>
+        <div class="case-text">
+          <h2 class="case-h case-h--s"><span class="en">Scores that can be corrected</span><span class="ar">درجات قابلة للتصحيح</span></h2>
+          <p><span class="en">Interviewers score each student by category. Coming back to a scored student opens the same form with the old marks, ready to update, instead of adding a second set.</span><span class="ar">يقيّم المُقابِل كل طالب في بنود محددة. والعودة إلى طالب مُقيَّم تفتح النموذج نفسه بالدرجات السابقة للتعديل، بدلاً من إضافة تقييم ثانٍ.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-next sheet">
+    <div class="wrap">
+      <div class="case-two">
+        <h2 class="case-h"><span class="en">What I would change now</span><span class="ar">ما كنت سأغيّره الآن</span></h2>
+        <div class="case-text">
+          <p><span class="en">The five choices are five separate fields in the code, while the server already sends how many are allowed. I would build the list from that number.</span><span class="ar">الرغبات الخمس خمسة حقول منفصلة في الكود، مع أن الخادم يرسل العدد المسموح. كنت سأبني القائمة من هذا الرقم.</span></p>
+          <p><span class="en">A half-filled form is lost if the page closes. I would keep a draft on the device.</span><span class="ar">النموذج غير المكتمل يضيع إذا أُغلقت الصفحة. كنت سأحفظ مسودة على الجهاز.</span></p>
+        </div>
+      </div>
+      <p class="case-go"><a href="employee-portal.html"><span><span class="en">Next project</span><span class="ar">المشروع التالي</span></span><b><span class="en">Employee self-service</span><span class="ar">بوابة خدمات الموظفين</span></b></a></p>
+    </div>
+  </section>
+
+  <section class="contact sheet" id="contact">
+    <div class="wrap">
+      <div class="contact__eyebrow mono"><span class="en">Contact</span><span class="ar">تواصل</span></div>
+      <h2 class="contact__big"><span class="en">Let's talk</span><span class="ar">خلّينا نتكلم</span></h2>
+      <p class="contact__v" style="max-width:52ch;margin-block-start:18px;color:rgba(255,255,255,.88)">
+        <span class="en">I'm looking for a front-end role, remote or Giza-based, in Angular or React. Email is the fastest way to reach me.</span>
+        <span class="ar">أبحث عن فرصة في تطوير الواجهات، عن بُعد أو من الجيزة، بـ Angular أو React. أسرع طريقة للوصول إليّ هي البريد.</span>
+      </p>
+      <a class="contact__mail" href="mailto:ahmed.badr.mostafaa@gmail.com">ahmed.badr.mostafaa@gmail.com</a>
+      <div class="contact__actions">
+        <a class="pill pill--solid" href="mailto:ahmed.badr.mostafaa@gmail.com?subject=Front-end%20role">
+          <span class="en">Email me</span><span class="ar">راسلني بالبريد</span>
+        </a>
+        <a class="pill" href="Ahmed-Badr-CV.pdf" download>
+          <span class="en">Download CV (PDF)</span><span class="ar">تحميل السيرة الذاتية (PDF)</span>
+        </a>
+      </div>
+
+      <div class="contact__grid">
+        <div>
+          <div class="contact__k"><span class="en">Phone</span><span class="ar">الهاتف</span></div>
+          <div class="contact__v"><a href="tel:+201554357738" dir="ltr">+20 155 435 7738</a></div>
+        </div>
+        <div>
+          <div class="contact__k">LinkedIn</div>
+          <div class="contact__v"><a href="https://www.linkedin.com/in/ahmed-badr-8389142b3/" target="_blank" rel="noopener">ahmed-badr-8389142b3</a></div>
+        </div>
+        <div>
+          <div class="contact__k">GitHub</div>
+          <div class="contact__v"><a href="https://github.com/Ahmedbadara12" target="_blank" rel="noopener">Ahmedbadara12</a></div>
+        </div>
+        <div>
+          <div class="contact__k"><span class="en">Based in</span><span class="ar">المقر</span></div>
+          <div class="contact__v"><span class="en">6th of October, Giza · GMT+2 · open to remote</span><span class="ar">٦ أكتوبر، الجيزة · GMT+2 · متاح عن بُعد</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in mono">
+    <span><span class="en">Designed and built by Ahmed Badr Mostafa, 2026.</span><span class="ar">تصميم وتطوير أحمد بدر مصطفى، ٢٠٢٦.</span></span>
+    <span style="display:flex;gap:18px">
+      <a href="#top"><span class="en">Back to top ↑</span><span class="ar">إلى الأعلى ↑</span></a>
+    </span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/case.js" defer></script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
