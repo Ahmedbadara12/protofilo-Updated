@@ -54,6 +54,24 @@
     ScrollTrigger.create({ trigger: '.about__lede', start: 'top 82%', end: 'bottom 52%', onUpdate: light, onRefresh: light });
     gsap.fromTo('.about__fig img', { rotation: -7 * dir, scale: 0.86 }, { rotation: 2 * dir, scale: 1, ease: 'none', scrollTrigger: scrub('.about', 'top bottom', 'center center') });
 
+    /* Flip: the interface comes apart into layers, turns around, and closes in the other language */
+    var from = dir === 1 ? 0 : 180;
+    var steps = gsap.utils.toArray('.flip__steps p');
+    var flip = gsap.timeline({ defaults: { ease: 'power1.inOut' }, scrollTrigger: Object.assign(scrub('.flip', 'top 60%', 'bottom bottom'), { invalidateOnRefresh: true }) });
+    var apart = function (n) { return function () { return document.querySelector('.flip__obj').offsetWidth * n; }; };
+    flip
+      .fromTo('.flip__obj', { '--rx': '34deg', '--rz': 0 + 'deg', '--ry': from + 'deg', '--gap': 0, '--x': 0 },
+        { '--rx': '6deg', '--rz': '0deg', '--ry': from + 'deg', '--gap': 0, '--x': 0, duration: 1.2 })
+      .to('.flip__obj', { '--rx': '54deg', '--rz': -32 * dir + 'deg', '--gap': apart(0.13), '--x': 1, duration: 2 })
+      .to({}, { duration: 0.5 })
+      .to('.flip__obj', { '--rx': '14deg', '--rz': '0deg', '--ry': from + 90 + 'deg', '--gap': apart(0.15), '--x': 0.5, duration: 1.6, ease: 'power1.in' })
+      .to('.flip__obj', { '--rx': '0deg', '--ry': from + 180 + 'deg', '--gap': 0, '--x': 0, duration: 1.8, ease: 'power2.out' })
+      .to({}, { duration: 0.7 })
+      .to(steps[0], { autoAlpha: 0, y: -14, duration: 0.3 }, 3.6)
+      .fromTo(steps[1], { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: 0.3 }, 3.9)
+      .to(steps[1], { autoAlpha: 0, y: -14, duration: 0.3 }, 5.7)
+      .fromTo(steps[2], { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: 0.3 }, 6);
+
     /* Section titles drive in from the reading edge */
     gsap.utils.toArray('.section__title').forEach(function (title) {
       gsap.from(title, {
@@ -89,6 +107,18 @@
       scale: 0.35, transformOrigin: dir === 1 ? '0% 100%' : '100% 100%', ease: 'none',
       scrollTrigger: scrub('.contact', 'top 90%', 'top 15%')
     });
+  }
+
+  /* The object leans towards the mouse */
+  var stage = document.querySelector('.flip__pin');
+  if (stage && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    var leanY = gsap.quickTo('.flip__tilt', 'rotationY', { duration: 0.6, ease: 'power2.out' });
+    var leanX = gsap.quickTo('.flip__tilt', 'rotationX', { duration: 0.6, ease: 'power2.out' });
+    stage.addEventListener('pointermove', function (e) {
+      leanY((e.clientX / window.innerWidth - 0.5) * 16);
+      leanX((0.5 - e.clientY / window.innerHeight) * 12);
+    });
+    stage.addEventListener('pointerleave', function () { leanY(0); leanX(0); });
   }
 
   var scenes = gsap.context(build);
