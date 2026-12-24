@@ -109,6 +109,29 @@
     });
   }
 
+  /* Project cards lean with the mouse; a drag lays them flat again */
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('.card').forEach(function (card) {
+      var flat = function () {
+        card.classList.remove('is-lifted');
+        card.style.setProperty('--lean-x', '0deg');
+        card.style.setProperty('--lean-y', '0deg');
+      };
+      card.addEventListener('pointermove', function (e) {
+        if (e.buttons) { flat(); return; }
+        var r = card.getBoundingClientRect();
+        var x = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+        var y = Math.min(1, Math.max(0, (e.clientY - r.top) / r.height));
+        card.classList.add('is-lifted');
+        card.style.setProperty('--lean-x', ((0.5 - y) * 9).toFixed(2) + 'deg');
+        card.style.setProperty('--lean-y', ((x - 0.5) * 14).toFixed(2) + 'deg');
+        card.style.setProperty('--mx', (x * 100).toFixed(1) + '%');
+        card.style.setProperty('--my', (y * 100).toFixed(1) + '%');
+      });
+      card.addEventListener('pointerleave', flat);
+    });
+  }
+
   /* The object leans towards the mouse */
   var stage = document.querySelector('.flip__pin');
   if (stage && matchMedia('(hover: hover) and (pointer: fine)').matches) {
