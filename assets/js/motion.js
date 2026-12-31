@@ -52,7 +52,9 @@
       words.forEach(function (w, i) { w.classList.toggle('is-lit', i < n); });
     };
     ScrollTrigger.create({ trigger: '.about__lede', start: 'top 82%', end: 'bottom 52%', onUpdate: light, onRefresh: light });
-    gsap.fromTo('.about__fig img', { rotation: -7 * dir, scale: 0.86 }, { rotation: 2 * dir, scale: 1, ease: 'none', scrollTrigger: scrub('.about', 'top bottom', 'center center') });
+    if (document.querySelector('.about__fig img')) {
+      gsap.fromTo('.about__fig img', { rotation: -7 * dir, scale: 0.86 }, { rotation: 2 * dir, scale: 1, ease: 'none', scrollTrigger: scrub('.about', 'top bottom', 'center center') });
+    }
 
     /* Flip: the interface comes apart into layers, turns around, and closes in the other language */
     var from = dir === 1 ? 0 : 180;

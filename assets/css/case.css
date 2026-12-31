@@ -3,7 +3,7 @@
 .case-title{font-size:calc(clamp(52px,11.4vw,188px) * var(--display-scale));line-height:.95}
 .case-h{font-size:calc(clamp(38px,5.4vw,84px) * var(--display-scale));line-height:1}
 .case-h--s{font-size:calc(clamp(30px,3.4vw,52px) * var(--display-scale));line-height:1.08}
-html[data-lang="ar"] :is(.case-title,.case-h){font-weight:800;line-height:1.4}
+html[data-lang="ar"] :is(.case-title,.case-h){font-weight:600;line-height:1.4}
 .case-text p{margin:0;max-width:58ch;font-size:clamp(1.02rem,1.3vw,1.2rem);line-height:1.6;color:var(--ink-soft)}
 .case-text p + p,.case-text .case-h + p{margin-block-start:16px}
 .case-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,5vw,80px);align-items:start}
@@ -73,7 +73,7 @@ html[dir="rtl"] .case-url{justify-items:end}
 .case-go{margin:clamp(48px,6vw,96px) 0 0;padding-block-start:clamp(20px,2.4vw,32px);border-block-start:1px solid var(--rule)}
 .case-go a{display:inline-grid;gap:4px}
 .case-go b{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:calc(clamp(34px,5vw,76px) * var(--display-scale));line-height:1.1;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.14em;text-decoration-color:transparent;transition:text-decoration-color .2s}
-html[data-lang="ar"] .case-go b{font-weight:800;line-height:1.5}
+html[data-lang="ar"] .case-go b{font-weight:600;line-height:1.5}
 .case-go a:hover b{text-decoration-color:currentColor}
 .case-pair--top{margin-block-start:0}
 
@@ -196,7 +196,7 @@ html[dir="rtl"] .flight i{transform-origin:right}
 #b-leaf > div + div{transform:rotateY(180deg)}
 .page{height:100%;display:flex;flex-direction:column;gap:clamp(6px,1vw,14px);padding:clamp(14px,3vw,40px);background:#fff;color:var(--night);box-shadow:inset 0 0 0 1px rgba(19,11,59,.12);overflow:hidden}
 .page b{font-family:var(--display);font-weight:400;font-size:calc(clamp(20px,2.8vw,40px) * var(--display-scale));line-height:1.15}
-html[data-lang="ar"] .page b{font-weight:800;line-height:1.4}
+html[data-lang="ar"] .page b{font-weight:600;line-height:1.4}
 .page i{height:clamp(4px,.7vw,9px);border-radius:9px;background:rgba(19,11,59,.14)}
 .page > span{margin-block-start:auto;font-size:.9rem}
 .page--cover{background:var(--sun);justify-content:center;text-align:center}
